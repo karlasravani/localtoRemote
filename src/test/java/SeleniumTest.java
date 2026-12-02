@@ -21,7 +21,7 @@ public class SeleniumTest {
     void teststeps() throws InterruptedException {
 
         Thread.sleep(2000);
-        driver.findElement(By.xpath("//li[text()='Sign In Portal']")).click();
+        driver.findElement(By.xpath("//li[text()='Sign In Portal']"));
         Thread.sleep(2000);
         driver.findElement(By.xpath("//input[@id='usr']")).sendKeys("sa");
         Thread.sleep(2000);
