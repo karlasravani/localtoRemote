@@ -24,7 +24,7 @@ public class SeleniumTest {
         driver.findElement(By.xpath("//li[text()='Sign In Portal']")).click();
         Thread.sleep(2000);
         driver.findElement(By.xpath("//input[@id='usr']")).sendKeys("sa");
-        Thread.sleep(2000);
+
         driver.findElement(By.xpath("//input[@id='pwd']")).sendKeys("sa");
         Thread.sleep(2000);
         driver.findElement(By.xpath("//input[@value='Login']")).click();
