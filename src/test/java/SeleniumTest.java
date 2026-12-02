@@ -37,5 +37,8 @@ public class SeleniumTest {
         Assert.assertEquals(ActualformalShoesElement, ExpectedformalShoesElement, "Formal Shoes text does not match");
 
         driver.close();
+
+
+        System.out.println("Test completed successfully.");
     }
 }
