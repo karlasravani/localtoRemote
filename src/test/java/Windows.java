@@ -11,26 +11,26 @@
         public static void main(String[] args) {
             WebDriver driver = new ChromeDriver();
 
-                driver.manage().window().maximize();
-                driver.get("https://www.facebook.com/");
+            driver.manage().window().maximize();
+            driver.get("https://www.facebook.com/");
 
-                String parentWindow = driver.getWindowHandle();
-                WebElement helpLink = driver.findElement(By.linkText("Help"));
-                String helpUrl = helpLink.getAttribute("href");
+            String parentWindow = driver.getWindowHandle();
+            WebElement helpLink = driver.findElement(By.linkText("Help"));
+            String helpUrl = helpLink.getAttribute("href");
 
-                driver.switchTo().newWindow(WindowType.TAB);
-                driver.get(helpUrl);
+            driver.switchTo().newWindow(WindowType.TAB);
+            driver.get(helpUrl);
 
-                new WebDriverWait(driver, Duration.ofSeconds(10))
-                        .until(d -> !d.getTitle().isBlank());
-                System.out.println("Child window title: " + driver.getTitle());
+            new WebDriverWait(driver, Duration.ofSeconds(10))
+                    .until(d -> !d.getTitle().isBlank());
+            System.out.println("Child window title: " + driver.getTitle());
 
 
-                driver.close();
-                driver.switchTo().window(parentWindow);
-                System.out.println("parent window title: " + driver.getTitle());
+            driver.close();
+            driver.switchTo().window(parentWindow);
+            System.out.println("parent window title: " + driver.getTitle());
 
-                driver.quit();
-
+            driver.quit();
         }
-    }
+        }
+
