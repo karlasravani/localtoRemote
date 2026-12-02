@@ -20,7 +20,6 @@ public class SeleniumTest {
     @Test
     void teststeps() throws InterruptedException {
 
-        driver.findElement(By.xpath("//input[@type='checkbox']")).click();
         Thread.sleep(2000);
         driver.findElement(By.xpath("//li[text()='Sign In Portal']")).click();
         Thread.sleep(2000);
@@ -40,5 +39,8 @@ public class SeleniumTest {
 
 
         System.out.println("Test completed successfully.");
+
+
+        System.out.println("Test completed successfully11.");
     }
 }
